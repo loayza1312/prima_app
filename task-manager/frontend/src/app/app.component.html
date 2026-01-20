@@ -1,0 +1,13 @@
+<div class="container mt-4">
+  <h2>Lista Task</h2>
+
+  <input type="text" [(ngModel)]="newTask" placeholder="Nuovo task">
+  <button (click)="addTask()" class="btn btn-primary btn-sm">Aggiungi</button>
+
+  <ul class="list-group mt-3">
+    <li *ngFor="let task of tasks" class="list-group-item d-flex justify-content-between">
+      {{ task.title }}
+      <button (click)="deleteTask(task.id)" class="btn btn-danger btn-sm">Elimina</button>
+    </li>
+  </ul>
+</div>
